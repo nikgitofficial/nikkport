@@ -9,7 +9,7 @@ export const sections = [
 
 export const stats = [
   ["20+", "Projects built"],
-  ["3+", "Years experience"],
+  ["5+", "Years experience"],
   ["MERN / Next.js", "Focus"],
 ];
 
